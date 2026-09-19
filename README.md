@@ -11,6 +11,7 @@ F5: Fill your Boost Gauge to the Value set in the Box right next to the Button. 
 <br>
 F6: Disable Boost Gauge Drain <br>
 <br>
-F7: Lock your current Wisp, using it doesn't remove it. However, the In-Game HUD doesn't update it. You can see your current Wisp in the Drop-Down box or in the Lock Image. Using Wisp that are not in specific Stages may crash your Game, for example: Giving you Frenzy in Tropical Resort Act 1 will crash it. This isn't consistent though, i could use Hover in TR1 for example, it won't load the Wisp model but it was usable. Feel free to test things out yourself in the Drop-Down Below, you can Pick your desired wisp <br>
+F7: Lock your current Wisp, using it doesn't remove it. However, the In-Game HUD doesn't update it. You can see your current Wisp in the Drop-Down box or in the Lock Image. Using Wisp that are not in specific Stages may crash your Game, <br>
+for example: Giving you Frenzy in Tropical Resort Act 1 will crash it. This isn't consistent though, i could use Hover in TR1 for example, it won't load the Wisp model but it was usable. Feel free to test things out yourself in the Drop-Down Below, you can Pick your desired wisp <br>
 <br>
 F8: Activates GodMode: Gives you a Set amount of Rings and Freezes them at that Value <br> 
