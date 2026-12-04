@@ -1,5 +1,5 @@
 # Options Satellite is a Speedrunning Practice tool for Steam / Epic Games 
-Epic is not tested yet, cant confirm it works!
+Inspired by the Shadow Generations Practice Tool "Chaos Spear"
 
 ## Controls
 
