@@ -108,7 +108,7 @@ namespace PracticeSatellite_working_title_
                 AttachToGame();
             }
             else
-            { 
+            {
                 DetachFromGame();
             }
         }
@@ -462,19 +462,18 @@ namespace PracticeSatellite_working_title_
         private void ControlsButton_Click(object sender, EventArgs e)
         {
             MessageBox.Show(
-                "I hope Epic works \n\n" +
                 "F1: Save Current Position\n\n" +
                 "F2: Load Current Position\n\n" +
                 "F5: Fill your Boost Gauge to the Value set in the Box right next to the Button." +
                 " The Value can be set from anything between 0-100\n\n" +
-                "F6: Disable Boost Gauge Drain\n\n"+
+                "F6: Disable Boost Gauge Drain\n\n" +
                 "F7: Lock your current Wisp, using it doesn't remove it." +
                 " However, the In-Game HUD doesn't update it. You can see your current Wisp" +
                 " in the Drop-Down box or in the Lock Image." +
                 " Using Wisp that are not in specific Stages may crash your Game, for example: Giving you Frenzy in Tropical Resort Act 1 will crash it." +
                 " This isn't consistent though, i could use Hover in TR1 for example, it won't load the Wisp model but it was usable. Feel free to test things out yourself\n\n" +
                 "in the Drop-Down Below, you can Pick your desired wisp\n\n" +
-                "F8: Activates GodMode: Gives you a Set amount of Rings and Freezes them at that Value\n\n" 
+                "F8: Activates GodMode: Gives you a Set amount of Rings and Freezes them at that Value\n\n"
 
                 );
         }
@@ -747,7 +746,7 @@ namespace PracticeSatellite_working_title_
                 {
                     return;
                 }
-                   
+
                 try
                 {
                     nuint addr = GetRingsValueAddress();
@@ -816,7 +815,7 @@ namespace PracticeSatellite_working_title_
             }
         }
 
-        
+
         private void ClampBoostTextBox()
         {
             float value = GetBoostFillValue();
@@ -899,6 +898,14 @@ namespace PracticeSatellite_working_title_
             base.OnFormClosing(e);
         }
 
-     
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void label6_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

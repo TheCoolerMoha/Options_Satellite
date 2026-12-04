@@ -120,132 +120,134 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label7.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label7.ForeColor = SystemColors.ActiveCaption;
-            label7.Location = new Point(490, 289);
+            label7.Location = new Point(489, 283);
             label7.Name = "label7";
-            label7.Size = new Size(33, 29);
+            label7.Size = new Size(32, 30);
             label7.TabIndex = 17;
             label7.Text = "Y:";
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label6.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label6.ForeColor = SystemColors.ActiveCaption;
-            label6.Location = new Point(491, 318);
+            label6.Location = new Point(489, 313);
             label6.Name = "label6";
-            label6.Size = new Size(32, 29);
+            label6.Size = new Size(32, 30);
             label6.TabIndex = 16;
             label6.Text = "Z:";
+            label6.Click += label6_Click;
             // 
             // label5
             // 
             label5.AutoSize = true;
-            label5.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label5.ForeColor = SystemColors.ActiveCaption;
-            label5.Location = new Point(490, 260);
+            label5.Location = new Point(489, 253);
             label5.Name = "label5";
-            label5.Size = new Size(33, 29);
+            label5.Size = new Size(33, 30);
             label5.TabIndex = 9;
             label5.Text = "X:";
             // 
             // label4
             // 
             label4.AutoSize = true;
-            label4.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label4.ForeColor = SystemColors.ActiveCaption;
             label4.Location = new Point(241, 224);
             label4.Name = "label4";
-            label4.Size = new Size(177, 29);
+            label4.Size = new Size(185, 30);
             label4.TabIndex = 15;
             label4.Text = "SAVED POSITION";
             // 
             // label3
             // 
             label3.AutoSize = true;
-            label3.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label3.ForeColor = SystemColors.ActiveCaption;
             label3.Location = new Point(16, 224);
             label3.Name = "label3";
-            label3.Size = new Size(205, 29);
+            label3.Size = new Size(215, 30);
             label3.TabIndex = 9;
             label3.Text = "CURRENT POSITION";
+            label3.Click += label3_Click;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label2.ForeColor = SystemColors.ActiveCaption;
             label2.Location = new Point(128, 46);
             label2.Name = "label2";
-            label2.Size = new Size(93, 29);
+            label2.Size = new Size(94, 30);
             label2.TabIndex = 9;
             label2.Text = "ATTACH";
             // 
             // labelCurrentX
             // 
             labelCurrentX.AutoSize = true;
-            labelCurrentX.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelCurrentX.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelCurrentX.ForeColor = Color.White;
             labelCurrentX.Location = new Point(16, 257);
             labelCurrentX.Name = "labelCurrentX";
-            labelCurrentX.Size = new Size(45, 29);
+            labelCurrentX.Size = new Size(47, 30);
             labelCurrentX.TabIndex = 9;
             labelCurrentX.Text = "X: -";
             // 
             // labelCurrentY
             // 
             labelCurrentY.AutoSize = true;
-            labelCurrentY.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelCurrentY.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelCurrentY.ForeColor = Color.White;
-            labelCurrentY.Location = new Point(16, 289);
+            labelCurrentY.Location = new Point(16, 287);
             labelCurrentY.Name = "labelCurrentY";
-            labelCurrentY.Size = new Size(45, 29);
+            labelCurrentY.Size = new Size(46, 30);
             labelCurrentY.TabIndex = 10;
             labelCurrentY.Text = "Y: -";
             // 
             // labelCurrentZ
             // 
             labelCurrentZ.AutoSize = true;
-            labelCurrentZ.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelCurrentZ.Font = new Font("Arial Narrow", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelCurrentZ.ForeColor = Color.White;
             labelCurrentZ.Location = new Point(17, 318);
             labelCurrentZ.Name = "labelCurrentZ";
-            labelCurrentZ.Size = new Size(44, 29);
+            labelCurrentZ.Size = new Size(40, 25);
             labelCurrentZ.TabIndex = 11;
             labelCurrentZ.Text = "Z: -";
             // 
             // labelSavedX
             // 
             labelSavedX.AutoSize = true;
-            labelSavedX.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelSavedX.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelSavedX.ForeColor = Color.White;
             labelSavedX.Location = new Point(241, 257);
             labelSavedX.Name = "labelSavedX";
-            labelSavedX.Size = new Size(45, 29);
+            labelSavedX.Size = new Size(47, 30);
             labelSavedX.TabIndex = 12;
             labelSavedX.Text = "X: -";
             // 
             // labelSavedY
             // 
             labelSavedY.AutoSize = true;
-            labelSavedY.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelSavedY.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelSavedY.ForeColor = Color.White;
             labelSavedY.Location = new Point(241, 289);
             labelSavedY.Name = "labelSavedY";
-            labelSavedY.Size = new Size(45, 29);
+            labelSavedY.Size = new Size(46, 30);
             labelSavedY.TabIndex = 13;
             labelSavedY.Text = "Y: -";
             // 
             // labelSavedZ
             // 
             labelSavedZ.AutoSize = true;
-            labelSavedZ.Font = new Font("Arial Narrow", 18F, FontStyle.Bold);
+            labelSavedZ.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             labelSavedZ.ForeColor = Color.White;
             labelSavedZ.Location = new Point(242, 318);
             labelSavedZ.Name = "labelSavedZ";
-            labelSavedZ.Size = new Size(44, 29);
+            labelSavedZ.Size = new Size(46, 30);
             labelSavedZ.TabIndex = 14;
             labelSavedZ.Text = "Z: -";
             // 
@@ -317,11 +319,11 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Arial Narrow", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label1.ForeColor = SystemColors.ActiveCaption;
             label1.Location = new Point(28, 25);
             label1.Name = "label1";
-            label1.Size = new Size(93, 29);
+            label1.Size = new Size(91, 30);
             label1.TabIndex = 7;
             label1.Text = "CHEATS";
             // 
