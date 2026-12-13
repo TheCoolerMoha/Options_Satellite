@@ -3,6 +3,7 @@ Inspired by the Shadow Generations Practice Tool "Chaos Spear"
 
 ## How to install
 - Download the zip folder from the latest Release
+  or
 - Clone the repo and build the program yourself
 
 ## Features
