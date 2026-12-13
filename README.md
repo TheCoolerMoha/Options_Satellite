@@ -1,4 +1,4 @@
-# Options Satellite is a Speedrunning Practice tool for Steam / Epic Games 
+# Options Satellite is a Sonic Colors: Ultimate Speedrunning Practice tool for Steam / Epic Games 
 Inspired by the Shadow Generations Practice Tool "Chaos Spear"
 
 ## How to install
